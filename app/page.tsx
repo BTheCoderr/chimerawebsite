@@ -45,7 +45,7 @@ export default function Home() {
           <div className="studio-section-head">
             <span className="studio-section-index">01 / THE COMPLETE KIT</span>
             <div><h2>Everything you need.<br /><em>Nothing unnecessary.</em></h2>
-              <p>Begin with the complete kit. Every part has a purpose, and the carbon can be replenished without replacing the glass and ceramic.</p></div>
+              <p>Begin with the complete kit. Everything has a purpose.</p></div>
           </div>
           <div className="studio-kit-layout">
             <figure className="studio-carafe-feature">
